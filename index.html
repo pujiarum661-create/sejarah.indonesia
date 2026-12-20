@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website pembelajaran interaktif tentang perjuangan mempertahankan kemerdekaan Indonesia tahun 1945–1949.">
+  <title>Jejak Merdeka — Perjuangan Indonesia 1945–1949</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Jejak Merdeka, beranda">
+      <span class="brand-mark">JM</span><span>JEJAK<span class="brand-red">MERDEKA</span><small>RUANG BELAJAR SEJARAH</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#beranda" class="active">Beranda</a>
+      <a href="#fisik">Perjuangan Fisik</a>
+      <a href="#diplomasi">Diplomasi</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kuis" class="nav-quiz">Kuis <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-grain"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span></span> LEMBARAN SEJARAH • 1945—1949</div>
+        <h1>Perjuangan Mempertahankan <em>Kemerdekaan</em> Indonesia</h1>
+        <p class="hero-subtitle">Kemerdekaan telah diproklamasikan. Namun, mempertahankannya membutuhkan keberanian, persatuan, dan kecerdikan diplomasi.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pengantar">Mulai Belajar <span>→</span></a>
+          <a class="btn btn-ghost" href="#timeline">Jelajahi Timeline <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>17 AGUSTUS 1945</span><i></i><span>27 DESEMBER 1949</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi bendera merah putih berkibar">
+        <div class="hero-photo">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Surabaya%201945%20scene.png" alt="Ilustrasi suasana perjuangan di Surabaya tahun 1945" onerror="this.style.display='none'">
+          <div class="photo-shade"></div>
+          <div class="photo-caption"><span>ARSIP PERJUANGAN</span><b>Semangat yang tak padam.</b></div>
+        </div>
+        <div class="stamp">INDONESIA<br><b>MERDEKA</b><small>1945</small></div>
+      </div>
+      <div class="hero-bottom"><span>01 / SEJARAH INDONESIA</span><span>GULIR UNTUK MENJELAJAHI ↓</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="pengantar">
+      <div class="section-kicker">PENGANTAR</div>
+      <div class="intro-grid">
+        <h2>Proklamasi bukanlah<br><em>akhir perjuangan.</em></h2>
+        <div class="intro-copy">
+          <p>Setelah Proklamasi Kemerdekaan pada 17 Agustus 1945, bangsa Indonesia masih harus menghadapi usaha Belanda untuk kembali berkuasa. Rakyat Indonesia mempertahankan kemerdekaan melalui dua cara, yaitu perjuangan fisik (pertempuran) dan perjuangan diplomasi (perundingan).</p>
+          <div class="intro-stat"><strong>2</strong><span>JALUR PERJUANGAN<br><b>Fisik & Diplomasi</b></span><strong>1945—49</strong><span>MASA MEMPERTAHANKAN<br><b>Kedaulatan Indonesia</b></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section" id="fisik">
+      <div class="section-heading">
+        <div><div class="section-kicker red-kicker">BAB 01 / PERLAWANAN</div><h2>Perjuangan <em>Fisik</em></h2></div>
+        <p>Perlawanan bersenjata dan pengorbanan rakyat di berbagai daerah untuk menjaga kemerdekaan.</p>
+      </div>
+      <div class="feature-band">
+        <div class="feature-image">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Battle%20of%20Surabaya%20-%20British%20Troops%2C%20Impressions%20of%20the%20Fight%20...%20in%20Indonesia%2C%20p16.jpg" alt="Arsip pasukan Inggris pada pertempuran Surabaya" loading="lazy">
+          <span>ARSIP FOTO • SURABAYA 1945</span>
+        </div>
+        <div class="feature-copy">
+          <span class="pill">PERISTIWA UTAMA</span>
+          <h3>Pertempuran<br>10 November 1945</h3>
+          <p>Perlawanan besar rakyat Surabaya terhadap pasukan Sekutu menjadi lambang keberanian dan pengorbanan dalam mempertahankan kemerdekaan.</p>
+          <button class="text-link" data-open="surabaya">Pelajari peristiwa <b>→</b></button>
+        </div>
+      </div>
+      <div class="card-grid" id="physicalCards"></div>
+
+      <div class="fivew-box">
+        <div class="fivew-title"><span class="section-kicker">CATATAN GURU</span><h3>Analisis <em>5W + 1H</em></h3><p>Pertempuran 10 November 1945</p></div>
+        <div class="fivew-grid">
+          <article><b>WHAT</b><h4>Apa peristiwanya?</h4><p>Pertempuran besar antara rakyat dan pejuang Indonesia melawan pasukan Sekutu di Surabaya.</p></article>
+          <article><b>WHEN</b><h4>Kapan terjadi?</h4><p>10 November 1945, setelah ketegangan dan bentrokan yang meningkat sejak akhir Oktober 1945.</p></article>
+          <article><b>WHERE</b><h4>Di mana?</h4><p>Di Kota Surabaya, Jawa Timur.</p></article>
+          <article><b>WHO</b><h4>Siapa yang terlibat?</h4><p>Arek-arek Surabaya, TKR, tokoh seperti Bung Tomo dan Gubernur Suryo, melawan pasukan Sekutu yang dipimpin Inggris. Brigadir A.W.S. Mallaby tewas dalam rangkaian pertempuran sebelumnya.</p></article>
+          <article><b>WHY</b><h4>Mengapa terjadi?</h4><p>Rakyat menolak kedatangan Sekutu yang diboncengi kepentingan Belanda untuk mengembalikan kekuasaan kolonial, serta menolak ultimatum agar pejuang menyerahkan persenjataan.</p></article>
+          <article><b>HOW</b><h4>Bagaimana jalannya?</h4><p>Rakyat dan pejuang melakukan perlawanan di berbagai titik kota. Pertempuran berlangsung sengit dan menimbulkan korban serta kerusakan besar.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="diplomacy-section" id="diplomasi">
+      <div class="section-wrap">
+        <div class="section-heading light-heading">
+          <div><div class="section-kicker">BAB 02 / JALUR PERUNDINGAN</div><h2>Perjuangan <em>Diplomasi</em></h2></div>
+          <p>Upaya mempertahankan pengakuan dan kedaulatan melalui perundingan, dukungan internasional, serta kesepakatan politik.</p>
+        </div>
+        <div class="diplomacy-intro">
+          <div class="diplomacy-mark">“</div>
+          <p>Selain bertempur, Indonesia juga berjuang di meja perundingan. Diplomasi menjadi cara untuk memperoleh pengakuan dunia dan menghentikan konflik.</p>
+        </div>
+        <div class="diplomacy-list" id="diplomacyCards"></div>
+      </div>
+    </section>
+
+    <section class="section-wrap timeline-section" id="timeline">
+      <div class="section-heading">
+        <div><div class="section-kicker red-kicker">URUTAN PERISTIWA</div><h2>Jejak waktu <em>1945—1949</em></h2></div>
+        <p>Rangkaian peristiwa penting sejak proklamasi hingga pengakuan kedaulatan.</p>
+      </div>
+      <div class="timeline" id="timelineItems"></div>
+    </section>
+
+    <section class="gallery-section" id="galeri">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><div class="section-kicker red-kicker">DOKUMENTASI</div><h2>Galeri <em>Sejarah</em></h2></div>
+          <p>Potongan arsip dan dokumentasi yang membantu kita membayangkan suasana perjuangan.</p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+        <p class="image-note">Catatan: foto arsip ditautkan ke Wikimedia Commons. Keterangan sumber dan lisensi dapat dilihat pada halaman masing-masing berkas.</p>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="kuis">
+      <div class="section-wrap quiz-layout">
+        <div class="quiz-intro">
+          <div class="section-kicker">UJI PEMAHAMAN</div>
+          <h2>Seberapa jauh kamu mengenal <em>sejarah perjuangan?</em></h2>
+          <p>Jawab pertanyaan berikut untuk menguji pemahamanmu tentang perjuangan fisik dan diplomasi Indonesia.</p>
+          <div class="quiz-seal">10<br><small>SOAL</small></div>
+        </div>
+        <div class="quiz-panel" id="quizPanel">
+          <div class="quiz-top"><span id="questionCount">PERTANYAAN 01 / 10</span><span id="quizProgressText">0% SELESAI</span></div>
+          <div class="progress"><span id="quizProgress"></span></div>
+          <div id="quizContent"></div>
+          <div class="quiz-controls"><button class="btn btn-quiet" id="prevQuestion" disabled>← Sebelumnya</button><button class="btn btn-primary" id="nextQuestion">Selanjutnya →</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="closing-inner">
+        <div class="section-kicker">PENUTUP</div>
+        <h2>Kemerdekaan adalah<br><em>warisan perjuangan.</em></h2>
+        <p>Perjuangan mempertahankan kemerdekaan mengajarkan bahwa persatuan, keberanian, pengorbanan, dan kecerdikan dalam berdiplomasi sangat penting bagi bangsa. Sebagai generasi muda, kita dapat menghargai perjuangan para pahlawan dengan belajar sungguh-sungguh, menjaga persatuan, menghormati perbedaan, dan berkontribusi bagi Indonesia.</p>
+        <div class="closing-flag"><span></span><span></span></div>
+        <a class="btn btn-primary" href="#beranda">Kembali ke Beranda ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#beranda"><span class="brand-mark">JM</span><span>JEJAK<span class="brand-red">MERDEKA</span><small>RUANG BELAJAR SEJARAH</small></span></a>
+    <p>Belajar sejarah, memahami perjuangan, menjaga masa depan.</p>
+    <span>© 2026 • MEDIA PEMBELAJARAN SEJARAH INDONESIA</span>
+  </footer>
+
+  <div class="modal" id="detailModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close aria-label="Tutup">×</button>
+      <div class="modal-image"><img id="modalImage" src="" alt=""></div>
+      <div class="modal-body">
+        <span class="pill" id="modalTag">MATERI SEJARAH</span>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-date" id="modalDate"></p>
+        <div id="modalText"></div>
+        <button class="btn btn-primary modal-done" data-close>Tutup Materi</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
